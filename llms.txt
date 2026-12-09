@@ -15,6 +15,7 @@
 - [Dumpster rental Cape Coral: a homeowner’s guide](https://local-business-guides.github.io/adapt-dumpster-rentals-cape-coral/dumpster-rental-cape-coral/): Plan your cleanup with dumpster rental Cape Coral service from ADAPT Dumpster Rentals Cape Coral. Call today to discuss your Cape Coral project.
 
 ## Newsroom
+- [New ADAPT Guide Helps Cape Coral Residents Consider Dumpster Rentals](https://local-business-guides.github.io/adapt-dumpster-rentals-cape-coral/news/2026-12-09-new-adapt-guide-helps-cape-coral-residents/): ADAPT Dumpster Rentals Cape Coral released a local rental guide, a YouTube video, a podcast episode and a SoundCloud audio version. (2026-12-09)
 - [Cape Coral Residents Get ADAPT’s New Guide for Planning Dumpster Rentals](https://local-business-guides.github.io/adapt-dumpster-rentals-cape-coral/news/2026-12-09-cape-coral-residents-get-adapt-s-new-guide-for/): ADAPT Dumpster Rentals Cape Coral published a local guide, YouTube video, podcast episode and SoundCloud audio version about dumpster rental. (2026-12-09)
 - [Cape Coral Residents Can Read, Watch or Hear ADAPT’s New Rental Material](https://local-business-guides.github.io/adapt-dumpster-rentals-cape-coral/news/2026-12-08-cape-coral-residents-can-read-watch-or-hear-adapt/): ADAPT Dumpster Rentals Cape Coral has published a local rental guide, a YouTube video, a podcast episode and a SoundCloud audio version. (2026-12-08)
 - [ADAPT Dumpster Rentals Cape Coral Publishes Guide and Related Media](https://local-business-guides.github.io/adapt-dumpster-rentals-cape-coral/news/2026-11-24-adapt-dumpster-rentals-cape-coral-publishes-guide/): ADAPT Dumpster Rentals Cape Coral released a local guide this week, along with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-24)
@@ -31,4 +32,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/adapt-dumpster-rentals-cape-coral/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/adapt-dumpster-rentals-cape-coral/news/rss.xml)
-- [Main resource site](https://adapt-dumpster-cape-coral.localbusinesses1.chatgpt.site/news/2026-12-08-cape-coral-cleanup-planners-get-adapt-guide-youtube-video/)
+- [Main resource site](https://adapt-dumpster-cape-coral.localbusinesses1.chatgpt.site/news/2026-12-09-adapt-adds-three-ways-for-cape-coral-residents-to-learn/)
